@@ -1,5 +1,5 @@
 {
-    "version": "9.0.8",
+    "version": "9.0.9",
     "description": "A document database with the scalability and flexibility.",
     "homepage": "https://www.mongodb.org",
     "license": {
@@ -14,9 +14,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.8.zip",
-            "hash": "ee18c81847efebd869564e8ec42ca37b0cac7fe353c321969c5db16c3b7e4e8e",
-            "extract_dir": "mongodb-win32-x86_64-windows-9.0.8"
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9.zip",
+            "hash": "ca8fc7941378a7a18aeffcdf02761b13da0d5affc87972354e42fcdb4463efb8",
+            "extract_dir": "mongodb-win32-x86_64-windows-9.0.9"
         }
     },
     "pre_install": [
