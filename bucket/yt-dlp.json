@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.06",
+    "version": "2026.12.12",
     "description": "yt-dlp is a youtube-dl fork based on the now inactive youtube-dlc. The main focus of this project is adding new features and patches while also keeping up to date with the original project",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "license": " Unlicense license",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win.zip",
-            "hash": "f5b1b60670e58b85079603c2c86e4a55ca71f50247061322ed7eec193dd65ea5"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip",
+            "hash": "838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7"
         }
     },
     "bin": [
