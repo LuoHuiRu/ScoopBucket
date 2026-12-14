@@ -1,12 +1,12 @@
 {
-    "version": "3.0.5",
+    "version": "3.1.0",
     "description": "Image uploader/manager",
     "homepage": "https://github.com/Molunerfinn/picgo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-Setup-3.0.5-x64.exe#/dl.7z",
-            "hash": "sha512:63e4f5a6a76c648ede7f6c4b2b3f074e27dd145813d0d870eb488062187fbc3cbd7b40b58618d3aa5ed8e57080d8983fecb677ec05707c3bcbc73d7b056bfea3",
+            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-Setup-3.1.0-x64.exe#/dl.7z",
+            "hash": "sha512:c36e0f16226ab4a4c1912eeef499f2f4fb31327463207ecd9d1e391aed9d81dd8217e002bd8471b8e74b857f32f11b60951a19077a7c22237062d05f6e58189c",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
