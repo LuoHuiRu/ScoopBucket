@@ -1,5 +1,5 @@
 {
-    "version": "9.20.0",
+    "version": "9.21.0",
     "description": "Powerful and easy to use e-book manager",
     "homepage": "https://calibre-ebook.com",
     "license": "GPL-3.0-only",
@@ -7,8 +7,8 @@
         "注意更新Calibre-patch-backend",
         "scoop reset Calibre-patch-backend"
     ],
-    "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.20.0/calibre-portable-installer-9.20.0.exe",
-    "hash": "319e1f0c11f3018feb06b4c5527bf42033820f75695d4d38947deeefcaea3338",
+    "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
+    "hash": "460a2a71734c3933c033edbec0fe1e164158efe582c79127f4f1a87a452eb6f5",
     "installer": {
         "script": [
             "Start-Process \"$dir\\calibre-portable-installer-$version.exe\" @(\"$dir\") -Wait",
